@@ -1,5 +1,3 @@
-## Spectral Deferred Correction & Co.
-
 _:postal_horn: This wiki intends to accumulate theoretical content and literature references on SDC and related time integration methods, with a specific focus on the algorithms implemented in pySDC. Its goal is to be an evolving source of knowledge, that could be used by people starting to learn about SDC, or eventually specialists in this field. **Any contribution to improve it is very welcome !**_
 
 Spectral Deferred Correction (SDC) methods are a class of time-stepping algorithm allowing to approximate the solution of initial value problem of the form :
@@ -13,18 +11,18 @@ SDC was originally introduced in 2000 [[1]](#ref1), based on the previously know
 It has received a particular attention since then, _e.g_ for the development of Implicit-Explicit (IMEX) time integration scheme [[2]](#ref2) or parallel-in-time methods [[3]](#ref3).
 Many variants have been developed since, and this Wiki intends to provide a extended state-of-the art overview of SDC methods and their implementations.
 
-### Table of content
+## Table of content
 
 :hammer_and_wrench: In construction ...
 
-#### To get started
+### To get started
 
 1. Picard Formulation and Collocation methods 
 2. Deferred Correction method and Gauss quadrature
 3. SDC sweep using low-order approximation
 4. Time-stepping and prolongation
 
-#### Advanced concepts
+### Advanced concepts
 
 1. Error analysis and accuracy order
 1. Algebraic representation
@@ -32,14 +30,14 @@ Many variants have been developed since, and this Wiki intends to provide a exte
 3. High order SDC sweep
 4. Numerical linear stability
 
-#### SDC variants
+### SDC variants
 
 1. IMEX-SDC
 2. Second Order Boris SDC
 3. Adaptive and Fault-tolerant SDC
 4. SDC for first order system of ODE's with mass matrix
 
-#### Parallel-in-time integration
+### Parallel-in-time integration
 
 1. Combining Parareal and SDC 
 2. Multilevel-SDC
