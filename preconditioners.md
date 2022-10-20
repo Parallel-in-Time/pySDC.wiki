@@ -52,7 +52,7 @@ $$
 
 Now let's plug this into the update formula where we add the corrections:
 $$
-u^{k+1} = u^{k} + \delta^{k+1} = u^{k} + \underbrace{u_0 + \Delta t QF(u^k) - u^k}_{r^k} + \underbrace{\Delta t Q_\Delta(F(u^k + \delta^{k+1}) - F(u^k))}_{\delta^{k+1}}.
+u^{k+1} = u^{k} + \delta^{k+1} = u^{k} + \underbrace{u_0 + \Delta t QF(u^k) - u^k}_{r^k} + \Delta t Q_\Delta(F(u^k + \delta^{k+1}) - F(u^k)).
 $$
 We see that the $u^k$ on the right hand side cancel, and we plug in the update formula on the right to replace the argument of $F(\Delta t, u^k + \delta^{k+1})$ with $F(\Delta t, u^{k+1}).$
 We end up with
